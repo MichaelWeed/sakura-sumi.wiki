@@ -32,7 +32,7 @@ Compress your codebase (replace with your actual path)
 `python scripts/compress.py "/path/to/your/codebase" -v`
 That's it! Your PDFs will be in {your_codebase}_ocr_ready/
 
-Web Portal (Recommended for Beginners)
+# Web Portal (Recommended for Beginners)
 
 <img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/d1f94734-f686-4f78-b4ea-4d6abde7ae92" />
 
